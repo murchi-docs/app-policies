@@ -19,9 +19,9 @@
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p class="muted">Photo Swipe for iPhone and iPad. Effective 12 December 2026.</p>
+<p class="muted">Photo Swipe for iPhone and iPad. Effective 15 December 2026.</p>
 
-<p>Photo Swipe looks through the photo library on your iPhone to find duplicates, similar shots, blurry photos, screenshots, screen recordings, large videos and other photos and videos you might not need, so you can swipe them away or make them smaller. All of that happens on your iPhone. No photo, video, thumbnail, fingerprint, location or other detail about your photos and videos is ever sent to the developer or anyone else.</p>
+<p>Photo Swipe looks through the photo library on your iPhone to find duplicates, similar shots, blurry photos, screenshots, screen recordings, large videos and other photos and videos you might not need, so you can swipe them away or make them smaller. All of that happens on your iPhone. No photo, video, thumbnail, fingerprint or other detail about your photos and videos is ever sent to the developer. The one thing that goes to anyone else is described under <a href="#places">Place names</a>: if you choose to hide a place, Apple names it from a rough area of the map. No photo, and no exact location, is sent.</p>
 
 <h2>What Photo Swipe collects</h2>
 <p>Nothing, unless you claim a founding-member spot. Photo Swipe has no accounts, no analytics, no advertising and no third-party code.</p>
@@ -37,20 +37,22 @@
 <ul>
   <li><strong>The results of checking each photo and video</strong>: its size and length, whether it looks blurry, dark, like a screenshot or a document, which photos and videos look alike, and a numeric fingerprint of each one used to compare them.</li>
   <li><strong>Faces</strong>: to pick the best shot in a burst, Photo Swipe uses Apple's on-device Vision to find faces and check whether eyes are open. It does not recognise who anyone is. It keeps only a score, on your iPhone.</li>
-  <li><strong>What you decided</strong>: photos you chose to keep (so they are not suggested again), photos waiting in the bin, and your settings.</li>
+  <li><strong>Where photos were taken</strong>: if a photo or video has a location, Photo Swipe copies its coordinates into its list on your iPhone so you can hide a place. They are used only on your iPhone to match photos to the places you hide.</li>
+  <li><strong>What you decided</strong>: photos you chose to keep (so they are not suggested again), photos waiting in the bin, what you chose to hide (years, months, albums, places and kinds of media such as screenshots), and your settings.</li>
   <li><strong>Space freed</strong>: how much space each clean-up freed, and how many days in a row you have cleaned up.</li>
 </ul>
 <p>Photo Swipe deletes photos and videos only after you confirm in the Photos app's own dialog. Deleted items stay in Recently Deleted in the Photos app for 30 days.</p>
 <p>When you compress a video or photo, Photo Swipe makes the smaller copy on your iPhone and saves it to your library with the same date, location and albums. The original goes into the app's bin and is deleted only when you delete from the bin and confirm, after which it stays in Recently Deleted for 30 days.</p>
 
 <h2>Backups</h2>
-<p>The photo fingerprints are left out of backups; the app makes them again if needed. The rest of what is listed above (photos you chose to keep, the bin, space freed and settings) is part of your iPhone's normal backup, if you use iCloud or a computer backup. Apple handles backups under its own privacy terms.</p>
+<p>The photo fingerprints are left out of backups; the app makes them again if needed. The rest of what is listed above (photos you chose to keep, the bin, space freed, what you chose to hide, place names and settings) is part of your iPhone's normal backup, if you use iCloud or a computer backup. Apple handles backups under its own privacy terms.</p>
 
 <h2>Network</h2>
 <ul>
   <li><strong>Founding members</strong>: as described above, and only when the app offers spots. Before you claim, the app asks the server how many spots are left; that request carries no identifiers.</li>
   <li><strong>Pricing</strong>: the app may download a small settings file saying which pricing phase it is in. That request carries no identifiers.</li>
   <li><strong>Purchases</strong>: tips and any future purchases are handled by Apple through the App Store. The developer receives only what App Store Connect shows every developer, such as sales totals, and never sees your payment details or Apple Account.</li>
+  <li id="places"><strong>Place names</strong>: only when you open Hidden, then Places, in Settings or from the calendar. To show a place by name, such as "Paris, France", Photo Swipe divides the map into squares about 10 km across, takes the busiest ones in your library, and asks Apple's map service (the iPhone's built-in reverse geocoding) for a name for the middle of each square. What is sent is that square's middle point, not the location of any photo, and no photo, date or other detail goes with it. The request goes to Apple, not to the developer, and Apple handles it under its own privacy terms. The names are saved on your iPhone, so each square is asked about once. Nothing is sent unless you open the Places list, and you can use every other part of Photo Swipe without it.</li>
   <li><strong>iCloud Photos</strong>: if your photos are in iCloud, opening a photo or video full screen, the next few cards in the stream, or compressing a photo or video may download it from iCloud to your iPhone through Apple's Photos. A compressed copy you save is uploaded to iCloud by Apple's Photos like any new photo. Nothing goes to the developer.</li>
 </ul>
 
